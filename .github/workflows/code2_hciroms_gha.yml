@@ -1,4 +1,4 @@
-name: Code 2, hci ROMS -- IEA plots
+name: Code 2, hci ROMS -- IEA anc cHCI plots
 on:
   workflow_dispatch
 
@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v5
 
       - name: Install Conda
         uses: conda-incubator/setup-miniconda@v3
@@ -37,6 +37,18 @@ jobs:
       - name: plot month and season IEA R CSV
         shell: bash -l {0}
         run: python code_gha/HCI_ROMS/create_oc_hciroms_rgnS_std.py
+
+      - name: create cHCI netcdf
+        shell: bash -l {0}
+        run: python code_gha/HCI_ROMS/create_cHCI_curves.py
+
+      - name: plot cHCI curves showing last 5 years
+        shell: bash -l {0}
+        run: python code_gha/HCI_ROMS/plot_cHCI_curves_last_5years.py
+
+      - name: plot cHCI timeseries for select months
+        shell: bash -l {0}
+        run: python code_gha/HCI_ROMS/plot_cHCI_timeseries_select_months.py
 
       - name: plot month and season IEA R CSV
         shell: bash -l {0}
