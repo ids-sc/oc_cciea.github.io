@@ -44,7 +44,7 @@ jobs:
 
       - name: plot cHCI curves showing last 5 years
         shell: bash -l {0}
-        run: python code_gha/HCI_ROMS/plot_cHCI_curves_last_5years.py
+        run: python code_gha/HCI_ROMS/plot_cHCI_curves_last5_years.py
 
       - name: plot cHCI timeseries for select months
         shell: bash -l {0}
