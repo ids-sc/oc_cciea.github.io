@@ -7,10 +7,10 @@ import numpy as np
 # Input variables, change these
 # -----------------------------------------------------------------------------
 # --input directory
-# dir_out = './data_gha/HCI_ROMS/'
-dir_out = './data_p14/HCI_ROMS/'
+dir_out = './data_gha/HCI_ROMS/'
 dir_in = dir_out
-dir_in = './oc_cciea.github.io/data_gha/HCI_ROMS/'
+# dir_out = './data_p14/HCI_ROMS/'
+# dir_in = './oc_cciea.github.io/data_gha/HCI_ROMS/'
 
 # .1)
 lat_rgn = [[43.5, 48], [40, 43.5], [35.5, 40], [30, 35.5]]
