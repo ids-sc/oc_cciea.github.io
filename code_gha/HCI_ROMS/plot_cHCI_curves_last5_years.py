@@ -125,7 +125,7 @@ for i in range(num_rgn):
 
 # save figure
 # create plot output directory
-dir_plots = '{}'.format(dir_plot_out)
+dir_plots = '{}/{}/'.format(dir_plot_out, iea_yr)
 
 # check if directory exist, if it doesn't then create
 try:

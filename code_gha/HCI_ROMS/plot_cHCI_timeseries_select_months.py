@@ -8,6 +8,18 @@ from matplotlib import rcParams
 from matplotlib import interactive
 
 
+import xarray as xr
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib import gridspec
+from matplotlib import interactive
+from matplotlib import rcParams
+from fun_mkdir import fun_mkdir
+interactive(True)
+
+
+
 # rc('font', **{'family': 'sans-serif', 'sans-serif': ['Times New Roman']})
 # turn of toolbar on fig, set font
 rcParams['mathtext.fontset'] = 'stix'
@@ -28,9 +40,10 @@ dir_in = dir_out
 # dir_in = './data_p14/HCI_ROMS/'
 
 # .2) plot
-mon_plot = [3, 7]
+mon_plot = [3, 7, 12]
 xlbl = 'Year'
 clr_vec = ['blue', 'dodgerblue', 'seagreen', 'red']
+mrkr_list = ['^', '*', 's', 'o']
 
 # .3) years want
 wndw = 5
@@ -76,7 +89,7 @@ fig = plt.figure(figsize=(fig_wdth, fig_hght))
 num_row = num_mon_plot
 num_clmn = 1
 gs1 = gridspec.GridSpec(num_row, num_clmn)
-gs1.update(left=0.1, right=0.9, bottom=0.3,
+gs1.update(left=0.1, right=0.8, bottom=0.3,
            top=0.7, wspace=0.15, hspace=0.1)
 
 for i in range(num_mon_plot):
@@ -87,13 +100,14 @@ for i in range(num_mon_plot):
     ax1 = plt.subplot(gs1[i, 0])
 
     for j in range(num_rgn):
-        plt.plot(yrs, chci_mtrx[:, j], color=clr_vec[j], label='Region {}'.format(rgn[j]))
+        plt.plot(yrs, chci_mtrx[:, j], marker=mrkr_list[j], color=clr_vec[j], label='Region {}'.format(rgn[j]), markersize=3)
 
     if i == 0:
         plt.legend(bbox_to_anchor=(0., 1.1, 1.0, .502), loc=3,
                    ncol=num_rgn, mode="expand", borderaxespad=0.,
                    frameon=None)
     # xticks
+    plt.gca().set_xticks(xtck)
     if i < num_mon_plot-1:
         plt.gca().set_xticklabels('')
     else:
@@ -101,11 +115,11 @@ for i in range(num_mon_plot):
 
     plt.ylabel('{} cHCI'.format(clndr.month_name[mon_plot[i]]))
     plt.minorticks_on()
-    plt.xlim([yrs[0], yrs[-1]])
+    plt.xlim([yrs[0]-0.3, yrs[-1]+0.3])
 
 # save figure
 # create plot output directory
-dir_plots = '{}'.format(dir_plot_out)
+dir_plots = '{}/{}/'.format(dir_plot_out, iea_yr)
 
 # check if directory exist, if it doesn't then create
 try:
