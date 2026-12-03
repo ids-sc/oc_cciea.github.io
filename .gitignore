@@ -4,5 +4,8 @@
 *.old
 test.*
 test*.*
-
+*.qmd
+*.bib
+!qmd_part/
+qmd_part/*
 **/*.quarto_ipynb
