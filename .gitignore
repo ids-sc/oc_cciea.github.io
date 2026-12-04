@@ -8,4 +8,8 @@ test*.*
 *.bib
 !qmd_part/
 qmd_part/*
+metadata.csv
+!figures/
+figures/*
+script_IDS.py
 **/*.quarto_ipynb

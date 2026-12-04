@@ -133,5 +133,5 @@ try:
 except OSError:
     if not os.path.isdir(dir_plots):
         raise
-fn_fig = '{}cHCI_curves_last_5years.png'.format(dir_plots)
+fn_fig = '{}oc_cHCI_curves_last_5years.png'.format(dir_plots)
 plt.savefig(fn_fig, dpi=300, bbox_inches='tight')

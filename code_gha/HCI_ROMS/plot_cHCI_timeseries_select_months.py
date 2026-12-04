@@ -8,18 +8,6 @@ from matplotlib import rcParams
 from matplotlib import interactive
 
 
-import xarray as xr
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-from matplotlib import gridspec
-from matplotlib import interactive
-from matplotlib import rcParams
-from fun_mkdir import fun_mkdir
-interactive(True)
-
-
-
 # rc('font', **{'family': 'sans-serif', 'sans-serif': ['Times New Roman']})
 # turn of toolbar on fig, set font
 rcParams['mathtext.fontset'] = 'stix'
@@ -127,5 +115,5 @@ try:
 except OSError:
     if not os.path.isdir(dir_plots):
         raise
-fn_fig = '{}cHCI_timeseries_select_months.png'.format(dir_plots)
+fn_fig = '{}oc_cHCI_timeseries_select_months.png'.format(dir_plots)
 plt.savefig(fn_fig, dpi=300, bbox_inches='tight')
