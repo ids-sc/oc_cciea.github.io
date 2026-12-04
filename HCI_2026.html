@@ -220,7 +220,7 @@ div.csl-indent {
 </header>
 
 
-<div id="1192f307" class="cell" data-execution_count="1">
+<div id="b777a8da" class="cell" data-execution_count="1">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sys</span>
@@ -261,8 +261,8 @@ div.csl-indent {
 <p><strong>CCIEA timeseries ID</strong> &nbsp; &nbsp; cciea_OC_HCI1, cciea_OC_HCI2, cciea_OC_HCI3, cciea_OC_HCI4</p>
 <p><strong>Region</strong> &nbsp; &nbsp; NCC (43.5-48.0N), CCC (40.0-43.5N), CCC (35.5-40.0N), SCC (30.0-35.5N)</p>
 <p><strong>Public availability statement</strong> &nbsp; &nbsp; Source data are publicly available.</p>
-<p><strong>Data sources</strong> &nbsp; &nbsp; Daily SST maps are optimally interpolated, remotely sensed temperatures <span class="citation" data-cites="Huang2021">(<a href="#ref-Huang2021" role="doc-biblioref">Huang et al. 2021</a>)</span>. The daily optimal interpolated AVHRR SST can be downloaded from ERDDAP, https://coastwatch.pfeg.noaa.gov/erddap/index.html, dataset ID: ncdcOisst21Agg. The daily data were averaged to monthly means, and the monthly values were used to calculate the HCI.</p>
-<p><strong>Additional Information</strong> &nbsp; &nbsp; The HCI is defined over 4 regions along the coast (43.5-48°N, 40-43.5°N, 35.5-40°N, and 30-35.5°N). The HCI is calculated the same for each region and is defined as the area of cool monthly averaged sea temperatures at a depth of 2 m that fall below a temperature threshold, in a region extending from the coast to 150 km offshore between the latitude ranges of the 4 regions. Each month has a unique temperature threshold that is defined as the spatial average of all 2 m temperatures from the coast to 75 km offshore in the latitudinal region for a given month over a climatological period of 1980 to 2010 <span class="citation" data-cites="santora2020habitat">(<a href="#ref-schroeder2022" role="doc-biblioref"><strong>schroeder2022?</strong></a>)</span>.</p>
+<p><strong>Data sources</strong> &nbsp; &nbsp; The regional HCIs use 2 m temperature data from two complimentary data-assimilative oceanic models of the CCLME <span class="citation" data-cites="moore2011">Neveu et al. (<a href="#ref-neveu2016historical" role="doc-biblioref">2016</a>)</span>. The models assimilate in situ hydrographic data and satellite observations for high spatial resolution on sub-daily time scales, providing an effective interpolation framework of sparse hydrographic observations or missing satellite temperature observations due to cloud coverage. Two time periods are included in this study, a 31 year period over 1980 to 2010 and a 10 year period from 2011 to December 2020. The model covering 1980–2010 is called WCRA31 and the model from 2011 to 2020 is called the Near Real Time (NRT). The NRT is updated daily and the output is served operationally by UCSC (https://oceanmodeling.ucsc.edu).</p>
+<p><strong>Additional Information</strong> &nbsp; &nbsp; The HCI is defined over 4 regions along the coast (43.5-48°N, 40-43.5°N, 35.5-40°N, and 30-35.5°N). The HCI is calculated the same for each region and is defined as the area of cool monthly averaged sea temperatures at a depth of 2 m that fall below a temperature threshold, in a region extending from the coast to 150 km offshore between the latitude ranges of the 4 regions. Each month has a unique temperature threshold that is defined as the spatial average of all 2 m temperatures from the coast to 75 km offshore in the latitudinal region for a given month over a climatological period of 1980 to 2010 <span class="citation" data-cites="santora2020habitat">Schroeder et al. (<a href="#ref-schroeder2022" role="doc-biblioref">2022</a>)</span>. The cumulative HCI (cHCI) is calculated for each year by taking the cumulative sum of the HCI starting from January to December. The cHCI has been related to the total humpback whale entanglements, with years of low cumulative habitat corresponding to higher whale entanglements <span class="citation" data-cites="santora2026chci">(<a href="#ref-santora2026chci" role="doc-biblioref">Santora et al. 2026</a>)</span>.</p>
 <p><strong>Figures</strong></p>
 <div id="fig-hci_map_regions" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -347,7 +347,7 @@ Figure&nbsp;1.1: The Habitat Compression Index (HCI) measures the area of cooler
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-hci_M-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1.2: Monthly habitat compression index (HCI) for January 1980 to November (<code>{r} cciea_yr</code>). The index describes the contraction and expansion of cool shelf habitat between the latitude range and from the coast out to 150 km offshore. Each month the area of water below a temperature threshold is calculated where a value of 0 represents no cool water in the region and a value of 1 indicates the whole area is comprised of cool water. Monthly resolved temperature thresholds are the spatial mean of temperature values between the latitude range and from the coast out to 75 km offshore over a climatological time period of 1980-2010.
+Figure&nbsp;1.2: Monthly habitat compression index (HCI) for January 1980 to November (2026). The index describes the contraction and expansion of cool shelf habitat between the latitude range and from the coast out to 150 km offshore. Each month the area of water below a temperature threshold is calculated where a value of 0 represents no cool water in the region and a value of 1 indicates the whole area is comprised of cool water. Monthly resolved temperature thresholds are the spatial mean of temperature values between the latitude range and from the coast out to 75 km offshore over a climatological time period of 1980-2010.
 </figcaption>
 </figure>
 </div>
@@ -451,9 +451,17 @@ Figure&nbsp;1.3: Seasonal averages of HCI.
 </div>
 </div>
 </div>
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 100.0%;justify-content: flex-start;">
+<ol type="a">
+<li>Cumulative habitat compression index – a method for tracking annual evolution of thermal habitat in the California Current Large Marine Ecosystem per biogeographic region for 2026 and the previous four years.</li>
+<li>Time series of cumulative habitat compression for the months March, July and December, these time series are significantly correlated to reported humpback whale entanglements <span class="citation" data-cites="santora2026chci">(<a href="#ref-santora2026chci" role="doc-biblioref">Santora et al. 2026</a>)</span>.</li>
+</ol>
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-chci-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1.4: Cumulative habitat compression index – a method for tracking annual evolution of thermal habitat in the California Current Large Marine Ecosystem per biogeographic region that highlights years above and below when thermal habitat was enhanced or truncated.
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-chci-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1.4
 </figcaption>
 </figure>
 </div>
@@ -468,11 +476,20 @@ Figure&nbsp;1.4: Cumulative habitat compression index – a method for tracking 
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-Huang2021" class="csl-entry" role="listitem">
-Huang, Boyin, Chunying Liu, Viva Banzon, et al. 2021. <span>“Improvements of the Daily Optimum Interpolation Sea Surface Temperature (DOISST) Version 2.1.”</span> <em>Journal of Climate</em> 34 (8): 2923–39. <a href="https://doi.org/10.1175/jcli-d-20-0166.1">https://doi.org/10.1175/jcli-d-20-0166.1</a>.
+<div id="ref-moore2011" class="csl-entry" role="listitem">
+Moore, Andrew M., Hernan G. Arango, Gregoire Broquet, et al. 2011. <span>“The Regional Ocean Modeling System (ROMS) 4-Dimensional Variational Data Assimilation Systems.”</span> <em>Progress in Oceanography</em> 91 (1): 50–73. <a href="https://doi.org/10.1016/j.pocean.2011.05.003">https://doi.org/10.1016/j.pocean.2011.05.003</a>.
+</div>
+<div id="ref-neveu2016historical" class="csl-entry" role="listitem">
+Neveu, Emilie, Andrew M. Moore, Christopher A. Edwards, et al. 2016. <span>“An Historical Analysis of the California Current Circulation Using ROMS 4D-Var: System Configuration and Diagnostics.”</span> <em>Ocean Modelling</em> 99 (March): 133–51. <a href="https://doi.org/10.1016/j.ocemod.2015.11.012">https://doi.org/10.1016/j.ocemod.2015.11.012</a>.
 </div>
 <div id="ref-santora2020habitat" class="csl-entry" role="listitem">
-<span class="nocase">Santora, Jarrod A, Nathan J Mantua, Isaac D Schroeder, et al.</span> 2020. <span>“Habitat Compression and Ecosystem Shifts as Potential Links Between Marine Heatwave and Record Whale Entanglements.”</span> <em>Nature Communications</em> 11 (1): 1–12.
+Santora, Jarrod A., Nathan J. Mantua, Isaac D. Schroeder, et al. 2020. <span>“Habitat Compression and Ecosystem Shifts as Potential Links Between Marine Heatwave and Record Whale Entanglements.”</span> <em>Nature Communications</em> 11 (1). <a href="https://doi.org/10.1038/s41467-019-14215-w">https://doi.org/10.1038/s41467-019-14215-w</a>.
+</div>
+<div id="ref-santora2026chci" class="csl-entry" role="listitem">
+Santora, Jarrod A., Isaac D. Schroeder, Elliott L. Hazen, et al. 2026. <span>“Whale Entanglements Disentangled Through the Lens of Cumulative Habitat Compression.”</span> <em>PLOS Climate</em> 5 (2): e0000723. <a href="https://doi.org/10.1371/journal.pclm.0000723">https://doi.org/10.1371/journal.pclm.0000723</a>.
+</div>
+<div id="ref-schroeder2022" class="csl-entry" role="listitem">
+Schroeder, Isaac D., Jarrod A. Santora, Nate Mantua, et al. 2022. <span>“Habitat Compression Indices for Monitoring Ocean Conditions and Ecosystem Impacts Within Coastal Upwelling Systems.”</span> <em>Ecological Indicators</em> 144 (November): 109520. <a href="https://doi.org/10.1016/j.ecolind.2022.109520">https://doi.org/10.1016/j.ecolind.2022.109520</a>.
 </div>
 </div>
 
