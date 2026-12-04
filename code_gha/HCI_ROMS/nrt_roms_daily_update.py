@@ -65,12 +65,12 @@ out_lbl = 'TS_nrt'
 # file name of hist and nrt roms
 fn1_in_hist = './data_gha/HCI_ROMS/sal_temp_hist.nc'
 fn1_in_nrt = './data_gha/HCI_ROMS/sal_temp_nrt.nc'
-# fn1_in_hist = './data_x13/HCI_ROMS/sal_temp_hist.nc'
-# fn1_in_nrt = './data_x13/HCI_ROMS/sal_temp_nrt.nc'
+# fn1_in_hist = './oc_cciea.github.io/data_gha/HCI_ROMS/sal_temp_hist.nc'
+# fn1_in_nrt = './oc_cciea.github.io/data_gha/HCI_ROMS/sal_temp_nrt.nc'
 
 
 # only download if there are these number of days available in the month
-day_check = 24
+day_check = 22
 
 # depth to interpolate
 z_int = np.array([-250., -200., -150., -100.,  -80.,  -60.,  -40.,  -20., -10., -5., -2.])
@@ -79,9 +79,9 @@ z_int = np.array([-250., -200., -150., -100.,  -80.,  -60.,  -40.,  -20., -10., 
 xdis = 55
 
 # name of the output directory
-# dir_out = './data_x13/HCI_ROMS/'
 dir_out = './data_gha/HCI_ROMS/'
 dir_in = dir_out
+# dir_out = './data_p14/HCI_ROMS/'
 
 # -----------------------------------------------------------------------------
 # END: Input variables, change these
@@ -221,13 +221,13 @@ if os.path.isfile(fn1_in_nrt):
         mon2 = time_nrt1[-1].astype(object).month
         day2 = time_nrt1[-1].astype(object).day
 
-        num_days_available = day2 - day1
+        num_days_available = day2 - day1 + 1
 
         num_day_clndr = clndr.monthrange(yr1, mon1)[1]
         
         print('yr1={}, mon1={}, day1={}, yr2={}, mon2={}, day2={}'.format(yr1, mon1, day1, yr2, mon2, day2))
         print('num_days_available={}, day_check={}'.format(num_days_available, day_check))
-        if num_days_available > day_check:
+        if num_days_available >= day_check:
             date_final = dates_wnt[i]
             date_append.append(date_final)
             num_day_diff = num_day_clndr - day2
