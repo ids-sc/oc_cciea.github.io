@@ -1,0 +1,65 @@
+name: Code 1, Update SST OI data using LFS
+on:
+  workflow_dispatch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+
+      - name: generate lfs file list
+        run: git lfs ls-files -l | cut -d' ' -f1 | sort > .lfs-assets-id
+      - name: restore lfs cache
+        uses: actions/cache@v5
+        id: lfs-cache
+        with:
+          path: .git/lfs
+          key: ${{ runner.os }}-lfs-${{ hashFiles('.lfs-assets-id') }}-v1
+      - name: pull lfs files
+        run: git lfs pull
+
+      - name: Install Conda
+        uses: conda-incubator/setup-miniconda@v3
+        with:
+          auto-update-conda: true
+          channels: conda-forge,defaults
+          python-version: 3.12
+          # These properties enable the use of mamba, which is much faster and far less error
+          # prone than conda while being completely compatible with the conda CLI
+          use-mamba: true
+          mamba-version: "*"	  
+
+      - name: Install some packages
+        # The `-l` is needed so conda environment activation works correctly
+        shell: bash -l {0}
+        run: |
+          mamba install -c conda-forge numpy pandas scipy matplotlib xarray dask netCDF4 bottleneck requests cartopy seawater
+    
+      - name: set pythonpath
+        run: |
+          echo "PYTHONPATH=code_gha/fun_gha/" >> $GITHUB_ENV
+
+      - name: Print dir tree and check disk space
+        shell: bash -l {0}
+        run: |
+          tree
+          df -h
+          which python
+
+      - name: Test conda installation
+        shell: bash -l {0}
+        run: conda info
+
+      - name: update sst oi monthly
+        shell: bash -l {0}
+        run: python code_gha/SSTspatial/sst_oi_daily_v21_update.py
+
+      - name: Print dir tree and check disk space
+        shell: bash {0}
+        run: |
+          tree
+          df -h
+      - name: git auto commit
+        uses: stefanzweifel/git-auto-commit-action@v7
