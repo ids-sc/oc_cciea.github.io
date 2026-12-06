@@ -13,3 +13,4 @@ metadata.csv
 figures/*
 script_IDS.py
 **/*.quarto_ipynb
+*~
