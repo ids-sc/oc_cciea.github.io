@@ -1,4 +1,4 @@
-name: Code 2 -- contour SST spatial status/trends 
+name: Code 2, Update SST OI data using LFS -- contour SST spatial status/trends 
 on:
   workflow_dispatch
 
@@ -29,13 +29,6 @@ jobs:
       - name: set pythonpath
         run: |
           echo "PYTHONPATH=code_gha/fun_gha/" >> $GITHUB_ENV
-      - name: Download file from Google Drive, encoded service secret
-        uses: Fork-on-the-Table-Collective/upload-to-download-from-gdrive@v2.0.0
-        with:
-          credentials: ${{ secrets.SERVICE_ACCOUNT_KEY_JSON }}
-          actionType: download
-          localPath: ./TS_monthly.nc
-          googleFileId: 1n7uOfzEfrv9Cg6YVxl20Sp3vqvLjrVGb
 
       - name: create sst spatial iea stautus/trends
         shell: bash -l {0}

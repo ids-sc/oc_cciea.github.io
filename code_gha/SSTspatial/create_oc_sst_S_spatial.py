@@ -10,11 +10,14 @@ from C_iea import C_iea
 # ----------------------------------------------------------------------
 iea_yr = 2026
 
-fn_in = 'TS_monthly.nc'
+# input dataset name, file type, dims
+name_wnt = 'TS_monthly'
+file_type = 'nc'
 
 ds1_dim = ['lat_vec', 'lon_vec', 'time']
 ds1_var = ['sst']
 
+# region
 lon_bgn = 195.125
 lon_end = 244.625
 lat_bgn = 30.125
@@ -35,7 +38,9 @@ att_coord = ['lon', 'lat']
 data_wnt = ['anom_end', 'mn5_sd', 'trnd5_sd']
 mrkr_wnt = ['map_marker_anom', 'map_marker_mn5', 'map_marker_trnd5']
 
+# dir_out = './oc_cciea.github.io/data_gha/SSTspatial/'
 dir_out = './data_gha/SSTspatial/'
+dir_in = dir_out
 
 # ----------------------------------------------------------------------
 # --END: Change These
@@ -48,7 +53,9 @@ num_season = len(season)
 yrs_wnt = np.arange(yr_clim_bgn, yr_clim_end+1)
 
 # open the data
-ds1_all = xr.open_dataset(fn_in)
+file_in = dir_in + '{}.{}'.format(name_wnt, file_type)
+
+ds1_all = xr.open_dataset(file_in)
 ds1 = ds1_all.sel(time=ds1_all.time.dt.year.isin(yrs_wnt))
 lat = ds1[ds1_dim[0]].data
 lon = ds1[ds1_dim[1]].data
