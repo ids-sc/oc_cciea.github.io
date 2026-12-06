@@ -1,0 +1,44 @@
+name: Code 2 UI -- plot IEA time series for a given year
+
+env:
+  PYTHON_VERSION: "3.12"
+
+
+on:
+  workflow_dispatch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Install Conda
+        uses: conda-incubator/setup-miniconda@v4
+        with:
+          auto-update-conda: true
+          channels: conda-forge,defaults
+          python-version: 3.12
+          # These properties enable the use of mamba, which is much faster and far less error
+          # prone than conda while being completely compatible with the conda CLI
+          use-mamba: true
+          mamba-version: "*"	  
+
+      - name: Install some packages
+        # The `-l` is needed so conda environment activation works correctly
+        shell: bash -l {0}
+        run: |
+          mamba install -c conda-forge numpy pandas scipy matplotlib xarray dask netCDF4 bottleneck requests cartopy seawater
+
+      - name: set pythonpath
+        run: |
+          echo "PYTHONPATH=code_gha/fun_gha/" >> $GITHUB_ENV
+
+      - name: code7_bakunUI_gha, Run Python plot R style CSV both Monthly and Seasonal
+        shell: bash -l {0}      
+        run: python code_gha/bakunUI/plot_IEA_figs_MS.py
+
+      - name: git auto commit
+        uses: stefanzweifel/git-auto-commit-action@v7
