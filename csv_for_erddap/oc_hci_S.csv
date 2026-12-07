@@ -186,7 +186,7 @@ year,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2023,2023,0.007839173548444775,0.005788212714796771,0.002050960833648004,0.013627386263241547,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 43.5-48N,nan,nan,0.0,4.0
 2024,2024,0.11620405570728609,0.08533888196980015,0.030865173737485943,0.20154293767708625,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 43.5-48N,nan,nan,0.0,4.0
 2025,2025,0.03212270887252156,0.03386496765641758,-0.001742258783896021,0.06598767652893914,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 43.5-48N,nan,nan,0.0,4.0
-2026,2026,0.1244390954848902,0.11684510214827866,0.0075939933366115375,0.24128419763316886,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 43.5-48N,nan,nan,0.0,4.0
+2026,2026,0.08584706097812479,0.10991151980314526,-0.024064458825020466,0.19575858078127006,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 43.5-48N,nan,nan,0.0,4.0
 1980,1980,0.1057231264897971,0.08163993742911549,0.024083189060681617,0.1873630639189126,Habitat Area (fraction below monthly threshold),Winter Habitat Compression Index over 40-43.5N,nan,nan,0.0,5.0
 1981,1981,0.0,0.0,0.0,0.0,Habitat Area (fraction below monthly threshold),Winter Habitat Compression Index over 40-43.5N,nan,nan,0.0,5.0
 1982,1982,0.6602090283551346,0.20007976083861936,0.4601292675165153,0.860288789193754,Habitat Area (fraction below monthly threshold),Winter Habitat Compression Index over 40-43.5N,nan,nan,0.0,5.0
@@ -374,7 +374,7 @@ year,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2023,2023,0.08256263646945093,0.09004152965383279,-0.007478893184381857,0.17260416612328372,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 40-43.5N,nan,nan,0.0,8.0
 2024,2024,0.4431531020867017,0.0544250528934531,0.3887280491932486,0.49757815498015484,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 40-43.5N,nan,nan,0.0,8.0
 2025,2025,0.08014484517396521,0.0777621445607846,0.002382700613180605,0.15790698973474981,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 40-43.5N,nan,nan,0.0,8.0
-2026,2026,0.16161369722242833,0.16161369722242833,0.0,0.32322739444485665,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 40-43.5N,nan,nan,0.0,8.0
+2026,2026,0.10774246481495221,0.15237085498481143,-0.044628390169859214,0.26011331979976365,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 40-43.5N,nan,nan,0.0,8.0
 1980,1980,0.08809081407386112,0.09481113545747022,-0.006720321383609104,0.18290194953133132,Habitat Area (fraction below monthly threshold),Winter Habitat Compression Index over 35.5-40N,nan,nan,0.0,9.0
 1981,1981,0.011043560212115318,0.015617952628857375,-0.004574392416742058,0.026661512840972693,Habitat Area (fraction below monthly threshold),Winter Habitat Compression Index over 35.5-40N,nan,nan,0.0,9.0
 1982,1982,0.6072609260775456,0.2394038939434588,0.36785703213408677,0.8466648200210043,Habitat Area (fraction below monthly threshold),Winter Habitat Compression Index over 35.5-40N,nan,nan,0.0,9.0
@@ -562,7 +562,7 @@ year,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2023,2023,0.06761586984370982,0.0752783131329468,-0.0076624432892369865,0.14289418297665663,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 35.5-40N,nan,nan,0.0,12.0
 2024,2024,0.3036019295113914,0.14395668954129343,0.159645239970098,0.44755861905268485,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 35.5-40N,nan,nan,0.0,12.0
 2025,2025,0.07440066124567059,0.04634404149089156,0.02805661975477903,0.12074470273656215,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 35.5-40N,nan,nan,0.0,12.0
-2026,2026,0.07255401100628309,0.07255401100628309,0.0,0.14510802201256617,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 35.5-40N,nan,nan,0.0,12.0
+2026,2026,0.04836934067085539,0.06840457757976824,-0.020035236908912853,0.11677391825062364,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 35.5-40N,nan,nan,0.0,12.0
 1980,1980,0.26587452548116125,0.091980075259006,0.17389445022215524,0.3578546007401673,Habitat Area (fraction below monthly threshold),Winter Habitat Compression Index over 30-35.5N,nan,nan,0.0,13.0
 1981,1981,0.2502950187875163,0.05028901725907343,0.2000060015284429,0.30058403604658973,Habitat Area (fraction below monthly threshold),Winter Habitat Compression Index over 30-35.5N,nan,nan,0.0,13.0
 1982,1982,0.5818658372164812,0.10523060738474206,0.47663522983173917,0.6870964446012233,Habitat Area (fraction below monthly threshold),Winter Habitat Compression Index over 30-35.5N,nan,nan,0.0,13.0
@@ -750,4 +750,4 @@ year,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2023,2023,0.3073885974796032,0.09079511049505641,0.21659348698454678,0.3981837079746596,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 30-35.5N,nan,nan,0.0,16.0
 2024,2024,0.6203871949923776,0.07754562254420659,0.542841572448171,0.6979328175365842,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 30-35.5N,nan,nan,0.0,16.0
 2025,2025,0.2982548709345851,0.10850260928832281,0.18975226164626227,0.4067574802229079,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 30-35.5N,nan,nan,0.0,16.0
-2026,2026,0.00814828457458987,0.00814828457458987,0.0,0.01629656914917974,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 30-35.5N,nan,nan,0.0,16.0
+2026,2026,0.005432189716393246,0.007682276370306985,-0.0022500866539137384,0.013114466086700232,Habitat Area (fraction below monthly threshold),Fall Habitat Compression Index over 30-35.5N,nan,nan,0.0,16.0
