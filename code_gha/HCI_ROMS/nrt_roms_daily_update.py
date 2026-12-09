@@ -171,8 +171,8 @@ day_end_nrt = ds1.time.dt.day.data[-1]
 date2 = np.datetime64('{}-{:02d}'.format(yr_end_nrt, mon_end_nrt), 'M')
 
 # Open the hist roms data
-if os.path.isfile(fn1_in_nrt):
-    print("1, File exists: {}".format(fn1_in_nrt))
+if os.path.isfile(fn1_in_hist):
+    print("1, File exists: {}".format(fn1_in_hist))
     ds2 = xr.open_dataset(fn1_in_hist)
 
 
@@ -306,6 +306,10 @@ if os.path.isfile(fn1_in_nrt):
             for k in range(num_var_wnt):
                 varM_mtrx[k, i, :, j, :] = ds_append[i][var_wnt[k]][0, :, iny[0], inx]
 
+
+    # remove monthly means that might have been redownloaded
+    in_date_keep = np.where(ds3.time.data < date_append[0])[0]
+
     # create nd.dataarray
     lat_indx = np.arange(0, ny_rng)
     lon_indx = np.arange(0, nx_rng)
@@ -317,7 +321,7 @@ if os.path.isfile(fn1_in_nrt):
     da2 = xr.DataArray(lat_mtrx, coords=[lat_indx, lon_indx],
                        dims=['lat_indx', 'lon_indx'])
     da3 = xr.DataArray(num_day_missing, coords=[time_out], dims=['time'])
-    da3_cmbn = xr.concat([ds3['day_missing'], da3], dim='time')
+    da3_cmbn = xr.concat([ds3['day_missing'][in_date_keep], da3], dim='time')
 
     ds_out = da1.to_dataset(name='lon_mtrx')
     ds_out['lat_mtrx'] = da2
@@ -328,7 +332,7 @@ if os.path.isfile(fn1_in_nrt):
                             coords=[time_out, depth, lat_indx, lon_indx],
                             dims=['time', 'depth', 'lat_indx', 'lon_indx'])
         # combine the original with the new downloaded NRT data
-        da1i_cmbn = xr.concat([ds3['{}_mtrx'.format(var_wnt[i])], da1i], dim='time')
+        da1i_cmbn = xr.concat([ds3['{}_mtrx'.format(var_wnt[i])][in_date_keep, :, :, :], da1i], dim='time')
         ds_out['{}_mtrx'.format(var_wnt[i])] = da1i_cmbn
 
     # filename out
