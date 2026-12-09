@@ -226,7 +226,7 @@ div.csl-indent {
 </header>
 
 
-<div id="6518057e" class="cell" data-execution_count="1">
+<div id="dea4f26f" class="cell" data-execution_count="1">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sys</span>
@@ -253,10 +253,7 @@ div.csl-indent {
 <span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>ds_id_npgo <span class="op">=</span> <span class="st">'cciea_OC_NPGO'</span></span>
 <span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>ts_id_list <span class="op">=</span> [<span class="st">'cciea_OC_NPGO'</span>]</span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>vec2_npgo, ds_id_lbl_npgo, rgn_lbl_npgo <span class="op">=</span> fun_script_IDS(df1, cell2_wnt, ds_id_npgo, ts_id_list)</span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>cndtns <span class="op">=</span> <span class="st">'Had high PDO'</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>vec2_npgo, ds_id_lbl_npgo, rgn_lbl_npgo <span class="op">=</span> fun_script_IDS(df1, cell2_wnt, ds_id_npgo, ts_id_list)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <p><strong>Description</strong> &nbsp; &nbsp; The CCLME is driven by atmosphere–ocean energy exchange that occurs on many temporal and spatial scales. Large-scale variability is represented by three indices: the status of the equatorial El Niño–Southern Oscillation (ENSO), described by the Oceanic Niño Index (ONI, <a href="https://origin.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php" class="uri">https://origin.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php</a>); the Pacific Decadal Oscillation <span class="citation" data-cites="Mantua1997">(PDO, <a href="#ref-Mantua1997" role="doc-biblioref">Mantua et al. 1997</a>)</span>; and the North Pacific Gyre Oscillation <span class="citation" data-cites="DiLorenzo2008">(NPGO, <a href="#ref-DiLorenzo2008" role="doc-biblioref">Di Lorenzo et al. 2008</a>)</span>. Positive ONI and PDO values and negative NPGO values usually denote conditions that lead to low CCLME productivity, whereas negative ONI and PDO values and positive NPGO values are associated with periods of high CCE productivity.</p>
@@ -269,6 +266,21 @@ div.csl-indent {
 <p>The NPGO is a low-frequency variation of sea surface height, indicating variations in the circulation of the North Pacific Subtropical Gyre and the Alaskan Gyre, which in turn relate to the source waters for the CCLME. Positive NPGO values are associated with increased equatorward flow, along with increased surface salinities, nutrients, and chlorophyll-a. Negative NPGO values are associated with decreases in such values, implying less subarctic source water and generally lower productivity.</p>
 <p>Oceanic Niño Index information and data are from the NOAA Climate Prediction Center (<a href="https://origin.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php" class="uri">https://origin.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php</a>). Pacific Decadal Oscillation data are served on the CCIEA ERDDAP server (<a href="https://oceanview.pfeg.noaa.gov/erddap/tabledap/cciea_OC_PDO.html" class="uri">https://oceanview.pfeg.noaa.gov/erddap/tabledap/cciea_OC_PDO.html</a>). North Pacific Gyre Oscillation data are from E. Di Lorenzo (<a href="https://www.o3d.org/npgo/index.html" class="uri">https://www.o3d.org/npgo/index.html</a>).</p>
 <p><strong>Figures</strong></p>
+<div id="fig-oni_pdo_npgo_M" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-oni_pdo_npgo_M-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures_gha/BasinScaleIndicators/2026/oc_ONI_PDO_NPGO_Monthly.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="ONI_PDO_NPGO"><img src="figures_gha/BasinScaleIndicators/2026/oc_ONI_PDO_NPGO_Monthly.png" class="img-fluid figure-img" style="width:70.0%"></a></p>
+<figcaption>ONI_PDO_NPGO</figcaption>
+</figure>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-oni_pdo_npgo_M-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2.1: Monthly values of the Oceanic Niño Index (ONI), the Pacific Decadal Oscillation (PDO), and the North Pacific Gyre Oscillation (NPGO), starting 1950 and ending 2026.
+</figcaption>
+</figure>
+</div>
 <p><br> <br> <br></p>
 <div id="fig-oni_pdo_npgo_S" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
@@ -278,7 +290,7 @@ div.csl-indent {
 <div id="fig-oni_S" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-subfloat-fig figure">
 <div aria-describedby="fig-oni_S-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="figures_gha/BasinScaleIndicators/2026/oc_ONI_Season.png" class="lightbox" data-gallery="fig-oni_pdo_npgo_S" title="Figure&nbsp;2.1&nbsp;(a): ONI"><img src="figures_gha/BasinScaleIndicators/2026/oc_ONI_Season.png" class="img-fluid figure-img" data-ref-parent="fig-oni_pdo_npgo_S"></a>
+<a href="figures_gha/BasinScaleIndicators/2026/oc_ONI_Season.png" class="lightbox" data-gallery="fig-oni_pdo_npgo_S" title="Figure&nbsp;2.2&nbsp;(a): ONI"><img src="figures_gha/BasinScaleIndicators/2026/oc_ONI_Season.png" class="img-fluid figure-img" data-ref-parent="fig-oni_pdo_npgo_S"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-subfloat-caption quarto-subfloat-fig" id="fig-oni_S-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (a) ONI
@@ -293,7 +305,7 @@ div.csl-indent {
 <div id="fig-pdo_S" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-subfloat-fig figure">
 <div aria-describedby="fig-pdo_S-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="figures_gha/BasinScaleIndicators/2026/oc_PDO_Season.png" class="lightbox" data-gallery="fig-oni_pdo_npgo_S" title="Figure&nbsp;2.1&nbsp;(b): PDO"><img src="figures_gha/BasinScaleIndicators/2026/oc_PDO_Season.png" class="img-fluid figure-img" data-ref-parent="fig-oni_pdo_npgo_S"></a>
+<a href="figures_gha/BasinScaleIndicators/2026/oc_PDO_Season.png" class="lightbox" data-gallery="fig-oni_pdo_npgo_S" title="Figure&nbsp;2.2&nbsp;(b): PDO"><img src="figures_gha/BasinScaleIndicators/2026/oc_PDO_Season.png" class="img-fluid figure-img" data-ref-parent="fig-oni_pdo_npgo_S"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-subfloat-caption quarto-subfloat-fig" id="fig-pdo_S-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (b) PDO
@@ -308,7 +320,7 @@ div.csl-indent {
 <div id="fig-npgo_S" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-subfloat-fig figure">
 <div aria-describedby="fig-npgo_S-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="figures_gha/BasinScaleIndicators/2026/oc_NPGO_Season.png" class="lightbox" data-gallery="fig-oni_pdo_npgo_S" title="Figure&nbsp;2.1&nbsp;(c): NPGO"><img src="figures_gha/BasinScaleIndicators/2026/oc_NPGO_Season.png" class="img-fluid figure-img" data-ref-parent="fig-oni_pdo_npgo_S"></a>
+<a href="figures_gha/BasinScaleIndicators/2026/oc_NPGO_Season.png" class="lightbox" data-gallery="fig-oni_pdo_npgo_S" title="Figure&nbsp;2.2&nbsp;(c): NPGO"><img src="figures_gha/BasinScaleIndicators/2026/oc_NPGO_Season.png" class="img-fluid figure-img" data-ref-parent="fig-oni_pdo_npgo_S"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-subfloat-caption quarto-subfloat-fig" id="fig-npgo_S-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 (c) NPGO
@@ -319,15 +331,15 @@ div.csl-indent {
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-oni_pdo_npgo_S-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2.1: Seasonal values of the Oceanic Niño Index (ONI), Pacific Decadal Oscillation (PDO), North Pacific Gyre Oscillation (NPGO) from 1950-2026.
+Figure&nbsp;2.2: Seasonal values of the Oceanic Niño Index (ONI), Pacific Decadal Oscillation (PDO), North Pacific Gyre Oscillation (NPGO) from 1950-2026.
 </figcaption>
 </figure>
 </div>
 <p><strong>2026 Conditions</strong></p>
 <ul>
-<li>El Niño event spanned the winter and spring 2023-24 and ENSO neutral by summer 2024 (<span class="quarto-unresolved-ref">?fig-oni_pdo_npgo_M</span> and <a href="#fig-oni_S" class="quarto-xref">Figure&nbsp;<span>2.1 (a)</span></a>).</li>
+<li>El Niño event spanned the winter and spring 2023-24 and ENSO neutral by summer 2024 (<a href="#fig-oni_pdo_npgo_M" class="quarto-xref">Figure&nbsp;<span>2.1</span></a> and <a href="#fig-oni_S" class="quarto-xref">Figure&nbsp;<span>2.2 (a)</span></a>).</li>
 <li>Short duration La Niña conditions are expected by Jan 2024 (59% chance), with a quick transition to ENSO neutral by March-May 2024 (61% chance), see <a href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/" class="uri">https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/</a>.</li>
-<li>PDO and NPGO both have the 5-year mean below 1 standard deviation (<span class="quarto-unresolved-ref">?fig-oni_pdo_npgo_M</span>), with the PDO having a negative 5-year trend.</li>
+<li>PDO and NPGO both have the 5-year mean below 1 standard deviation (<a href="#fig-oni_pdo_npgo_M" class="quarto-xref">Figure&nbsp;<span>2.1</span></a>), with the PDO having a negative 5-year trend.</li>
 </ul>
 <p><strong>References</strong></p>
 
