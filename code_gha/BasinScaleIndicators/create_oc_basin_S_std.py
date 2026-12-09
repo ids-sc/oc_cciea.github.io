@@ -15,7 +15,7 @@ from fun_pd_df2csvR_time import fun_pd_df2csvR_time
 basin_wnt = ['ONI', 'PDO', 'NPGO']
 
 # --input directory
-<<dir_out_basin>>
+dir_out = './data_gha/BasinScaleIndicators/'
 dir_in = dir_out
 # dir_in = './data_gha/BasinScaleIndicators/'
 
