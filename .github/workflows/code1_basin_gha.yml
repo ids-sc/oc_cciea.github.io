@@ -1,0 +1,52 @@
+name: Code1 Basin -- Python Download Basin and create IEA CSV
+
+env:
+  PYTHON_VERSION: "3.12"
+
+
+on:
+  workflow_dispatch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Install Conda
+        uses: conda-incubator/setup-miniconda@v4
+        with:
+          auto-update-conda: true
+          channels: conda-forge,defaults
+          python-version: 3.12
+          # These properties enable the use of mamba, which is much faster and far less error
+          # prone than conda while being completely compatible with the conda CLI
+          use-mamba: true
+          mamba-version: "*"	  
+
+      - name: Install some packages
+        # The `-l` is needed so conda environment activation works correctly
+        shell: bash -l {0}
+        run: |
+          mamba install -c conda-forge numpy pandas scipy matplotlib xarray dask netCDF4 bottleneck requests cartopy seawater
+
+      - name: set pythonpath
+        run: |
+          echo "PYTHONPATH=code_gha/fun_gha/" >> $GITHUB_ENV
+
+      - name: code3_basin_gha, Run Python download data from Erddap
+        shell: bash -l {0}      
+        run: python code_gha/BasinScaleIndicators/download_basin_gha.py
+
+      - name: code4_basin_gha, Run Python save data to R style CSV Monthly
+        shell: bash -l {0}      
+        run: python code_gha/BasinScaleIndicators/create_oc_basin_M_std.py
+
+      - name: code5_basin_gha, Run Python save data to R style CSV Seasonal
+        shell: bash -l {0}     
+        run: python code_gha/BasinScaleIndicators/create_oc_basin_S_std.py
+
+      - name: git auto commit
+        uses: stefanzweifel/git-auto-commit-action@v7
