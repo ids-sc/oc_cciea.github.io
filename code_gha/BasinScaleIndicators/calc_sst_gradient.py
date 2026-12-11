@@ -9,8 +9,8 @@ import numpy as np
 # -----------------------------------------------------------------------------
 # .1) sst time series
 fn_sst = './data_gha/SSTspatial/TS_monthly.nc'
-fn1_hci = './data_gha/HCI/sst_oi_lat_30_48_xdis_75km.nc'
-fn2_hci = './data_gha/HCI/sst_oi_lat_30_48_xdis_150km.nc'
+fn1_hci = './data_gha/HCI_ROMS/sst_oi_lat_30_48_xdis_75km.nc'
+fn2_hci = './data_gha/HCI_ROMS/sst_oi_lat_30_48_xdis_150km.nc'
 
 # fn_sst = './oc_cciea.github.io/data_gha/SSTspatial/TS_monthly.nc'
 # fn1_hci = './oc_cciea.github.io/data_gha/HCI_ROMS/temp_mtrx_lat_30_48_xdis_75km.nc'
