@@ -192,10 +192,10 @@ for iii in range(num_roll_wnt):
                        alpha=0.3, linewidth=0.5)
 
         # plot labels
-        xlm = ax1.get_xlim()
-        xpt = xlm[0] - np.diff(xlm)[0]/8
-        ypt = ylm[1] + np.diff(ylm)[0]/30
-        plt.text(xpt, ypt, '{})'.format(plt_lbl[i]), fontsize=12)
+        # xlm = ax1.get_xlim()
+        # xpt = xlm[0] - np.diff(xlm)[0]/8
+        # ypt = ylm[1] + np.diff(ylm)[0]/30
+        # plt.text(xpt, ypt, '{})'.format(plt_lbl[i]), fontsize=12)
 
     # create plot output directory
     dir_plots = '{}{}/'.format(dir_plot_out, iea_yr)
