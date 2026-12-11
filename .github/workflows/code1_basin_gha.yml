@@ -48,5 +48,9 @@ jobs:
         shell: bash -l {0}     
         run: python code_gha/BasinScaleIndicators/create_oc_basin_S_std.py
 
+      - name: code9_basin_gha, create SST gradients
+        shell: bash -l {0}     
+        run: python code_gha/BasinScaleIndicators/calc_sst_gradient.py
+
       - name: git auto commit
         uses: stefanzweifel/git-auto-commit-action@v7

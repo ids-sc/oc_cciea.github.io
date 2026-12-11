@@ -1,4 +1,4 @@
-name: Code2 Basin -- plot IEA time series for a given year
+name: Code2 Basin -- plot IEA time series for a given year and plot sst onshore/offshore difference
 
 env:
   PYTHON_VERSION: "3.12"
@@ -39,6 +39,10 @@ jobs:
       - name: code6_basin_gha, Run Python plot R style CSV both Monthly and Seasonal
         shell: bash -l {0}      
         run: python code_gha/BasinScaleIndicators/plot_IEA_figs_MS.py
+
+      - name: code10_basin_gha, Plot gradient map and onshore/offshore time series
+        shell: bash -l {0}      
+        run: python code_gha/BasinScaleIndicators/plot_sst_gradient_and_pdo.py
 
       - name: git auto commit
         uses: stefanzweifel/git-auto-commit-action@v7

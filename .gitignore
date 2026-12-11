@@ -14,3 +14,4 @@ figures/*
 script_IDS.py
 **/*.quarto_ipynb
 *~
+index.*
