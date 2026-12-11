@@ -44,7 +44,7 @@ roll_vec = np.arange(1, 32)
 
 # .2) basin indices
 dir_basin = './data_gha/BasinScaleIndicators/'
-dir_basin = './oc_cciea.github.io/data_gha/BasinScaleIndicators/'
+# dir_basin = './oc_cciea.github.io/data_gha/BasinScaleIndicators/'
 basin_wnt = ['PDO', 'ONI', 'NPGO']
 
 # .3) output directory
