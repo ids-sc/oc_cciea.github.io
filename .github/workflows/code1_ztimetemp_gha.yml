@@ -1,7 +1,6 @@
-name: Code1: DepthTimeTemp at NH25 and 93.30
+name: Code1, DepthTimeTemp at NH25 and 93.30
 on:
   workflow_dispatch
-
 jobs:
   build:
     runs-on: ubuntu-latest
