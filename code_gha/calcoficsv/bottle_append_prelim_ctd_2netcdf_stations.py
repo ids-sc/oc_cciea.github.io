@@ -1,12 +1,11 @@
 import os
 import re
-import shutil
 import xarray as xr
 import pandas as pd
 import numpy as np
 from numpy import ma
 
-# --Create Netcdf files for the 113 "core" stations of CalCOFI. The data is
+# --Create Netcdf files for the 66 "core" stations of CalCOFI. The data is
 # --from the CalCOFI CSV and prelimary CTD data. These files can are
 # --downloaded from the CalCOFI data page. This code should be run as often
 # --as the data (CSV or prelimCTD) gets updated by CalCOFI.
@@ -31,6 +30,7 @@ from numpy import ma
 # output directory
 dir_out = './data_gha/CalCofiCSV/'
 # dir_out = './data_p14/CalCofiCSV'
+# dir_out = './oc_cciea.github.io/data_gha/CalCofiCSV/'
 
 # --max depth of data matrix (time x depth) for each station
 max_dpth = 500
@@ -94,7 +94,6 @@ fn_d = dir_out + '/' + 'prelim_ctd.nc'
 # --get the size of input variables
 num_var2_b = len(var2_b_wnt)
 num_var1_c = len(var1_c_wnt)
-
 
 # --interpolate variables over these depths
 dpth_int = np.arange(0, max_dpth+1)
@@ -265,6 +264,3 @@ for i in range(num_sttn):
 
     # --Save Dataset to a netcdf file
     ds1.to_netcdf(dir_fn)
-
-# remove some large files that can not be commit to github
-os.remove(fn_d)

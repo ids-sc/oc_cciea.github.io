@@ -5,6 +5,7 @@ import numpy as np
 import seawater as sw
 from numpy import ma
 
+
 # ----------------------------------------------------------------------
 # --BEGIN: Change These
 # ----------------------------------------------------------------------
@@ -12,9 +13,6 @@ from numpy import ma
 # 1) 'prelim_all_ctd.nc' -- has most the data interopolated on bottle depth
 # 2) 'prelim_ctd.nc' -- has the best available columns interpolated 1 m 
 #                       intervals, data to be appended to the bottle database
-
-
-
 # --max depth of data matrix (time x depth) for each station
 dpth1_int = np.array([0, 2, 4, 8, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 125, 150, 200, 250, 300, 350, 400, 450, 500, 520, 540])
 
@@ -219,10 +217,10 @@ for ii in range(0, num_qrtr_d):
                 # recalculate potential temperature and replace the one that
                 # was in the CSV file, want to do this because sometimes the
                 # CSV file doesn't have data in the PoT1 column
-                t1 = np.squeeze(unq_mtrx_d[0, :, kk])
-                s1 = np.squeeze(unq_mtrx_d[1, :, kk])
-                datad = sw.ptmp(s1, t1, dpth1_int, 0)
-                unq_mtrx_d[0, :, kk] = datad
+                # t1 = np.squeeze(unq_mtrx_d[0, :, kk])
+                # s1 = np.squeeze(unq_mtrx_d[1, :, kk])
+                # datad = sw.ptmp(s1, t1, dpth1_int, 0)
+                # unq_mtrx_d[0, :, kk] = datad
 
             # --2D variables, take mean of all casts to get a single profile
             # --for a given station
@@ -237,6 +235,7 @@ for ii in range(0, num_qrtr_d):
             var1_mtrx_d[jj, 3, ii] = np.mean(lon_unq)
             var1_mtrx_d[jj, 4, ii] = qrtr_d[ii]
             var1_mtrx_d[jj, 5, ii] = np.mean(mon_unq)
+
 # --------------------------------------------------------------------
 # --Process Nutrient data
 # --------------------------------------------------------------------
@@ -257,7 +256,7 @@ for i in range(num_qrtr_d):
 num_qrtr_n = len(study_all_n)
 
 for ii in range(num_qrtr_n):
-    df_n1 = df_n.loc[df_n['Study']==study_all_n[ii]]
+    df_n1 = df_n.loc[df_n['Study']==study_d[ii]]
 
     # index that the nutrient data matches the quarter of the ctd_prelim
     in_qrtr_mtrx = np.where(np.array(study_all_d)==study_all_n[ii])[0]
@@ -302,7 +301,7 @@ for ii in range(num_qrtr_n):
                     dpthn = ma.array(dpth_nq, mask=np.isnan(var_ll))
                     if dpthn.compressed().size > 0:
                         data_int = np.interp(
-                            dpth_int, dpthn.compressed(), vard.compressed(),
+                            dpth1_int, dpthn.compressed(), vard.compressed(),
                             left=np.nan, right=np.nan)
                     else:
                         data_int = np.zeros(num_int1)*np.nan
@@ -408,9 +407,9 @@ for ii in range(0, num_qrtr_d):
             var_ll_m = ma.array(var_ll, mask=np.isnan(var_ll))
             dpth_ll_m = ma.array(dpth_ll, mask=np.isnan(var_ll))
 
-            if dpthd.compressed().size > 0:
-                data_int = np.interp(dpth2_int, dpthd.compressed(
-                ), vard.compressed(), left=np.nan, right=np.nan)
+            if dpth_ll_m.compressed().size > 0:
+                data_int = np.interp(dpth2_int, dpth_ll_m.compressed(
+                ), var_ll_m.compressed(), left=np.nan, right=np.nan)
             else:
                 data_int = np.zeros(num_int2)*np.nan
 
