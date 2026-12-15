@@ -1,4 +1,4 @@
-name: Code1 calcoficsv -- create individual station netcdf files
+name: Code1 calcofi IO -- use calcofi.io ctd cast data to create individiual netcdf station data files
 on:
   workflow_dispatch
 
