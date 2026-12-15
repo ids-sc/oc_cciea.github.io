@@ -103,8 +103,6 @@ ds1 = xr.open_dataset(fn_dir_download)
 # --------------------------------------------------------------------
 # --Process CTD data
 # --------------------------------------------------------------------
-zzz = xr.open_dataset('./oc_cciea.github.io/data_gha/CalCofiCSV/prelim_all_ctd.nc')
-
 da1 = ds1['grid_key']
 
 num_profile = da1.shape[0]
