@@ -40,8 +40,8 @@ file_type = 'nc'
 
 # input files
 file_s = './data_gha/CalCofiIO/calcofi_stations66.csv'
-file_b = './data_gha/CalCofiIO/data_from_calcofi_org/Bottle_subset.csv'
-file_c = './data_gha/CalCofiIO/data_from_calcofi_org/Cast_subset.csv'
+file_b = './data_gha/CalCofiCSV/data_from_calcofi_org/Bottle_subset.csv'
+file_c = './data_gha/CalCofiCSV/data_from_calcofi_org/Cast_subset.csv'
 # file_s = './oc_cciea.github.io/data_gha/CalCofiCSV/calcofi_stations66.csv'
 # file_b = './oc_cciea.github.io/data_gha/CalCofiCSV/data_from_calcofi_org/Bottle_subset.csv'
 # file_c = './oc_cciea.github.io/data_gha/CalCofiCSV/data_from_calcofi_org/Cast_subset.csv'
