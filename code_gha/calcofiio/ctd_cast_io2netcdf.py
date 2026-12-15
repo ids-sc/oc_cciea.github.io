@@ -22,7 +22,7 @@ max_b_dpth = 500
 dpth2_int = np.arange(0, max_b_dpth+1)
 
 # -- files of stations
-file_s = './data_gha/CalCofiIO/calcofi_stations66.csvt'
+file_s = './data_gha/CalCofiIO/calcofi_stations66.csv'
 # file_s = './oc_cciea.github.io/data_gha/CalCofiIO/calcofi_stations66.csv'
 
 # -- download url for the ctd-cast netcdf file and temporary directory to save it 
