@@ -74,7 +74,7 @@ file_M = fn_in[0]
 dfM = pd.read_csv(file_M)
 
 # Plot monthly on one figure
-fun_pd_df2IEA_fig_blue_test(dfM, nr, nc, [1, 2, 3], yr_clim_bgn, yr_clim_end, wndw, yy_wnt, marker_flag=1)
+fun_pd_df2IEA_fig_blue(dfM, nr, nc, [1, 2, 3], yr_clim_bgn, yr_clim_end, wndw, yy_wnt, marker_flag=1)
 
 file_pre = 'oc'
 fn_fig_Q_all = '{}{}_{}_Month{}'.format(
