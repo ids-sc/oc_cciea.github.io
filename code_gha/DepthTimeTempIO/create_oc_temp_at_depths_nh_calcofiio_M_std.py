@@ -18,8 +18,7 @@ num_sttn = len(sttn_wnt)
 
 # --output and input directory
 dir_out = './data_gha/DepthTimeTempIO/'
-dir_in = [dir_out, dir_out]
-# dir_in = ['./data_p14/DepthTimeTemp/', './data_p14/CalCofiIO/']
+dir_in = ['./data_gha/DepthTimeTempIO/', './data_gha/CalCofiIO/']
 
 # --input file type extension
 file_type_in = 'nc'
