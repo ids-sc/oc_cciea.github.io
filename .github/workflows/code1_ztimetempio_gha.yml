@@ -32,6 +32,12 @@ jobs:
       - name: Make depth time temperature anom plots at NH25 and 93.30
         shell: bash -l {0}
         run: python code_gha/DepthTimeTempIO/contour_time_depth_temp_anom_nh_calcofiio.py
+      - name: Create time series of temp at selected depths
+        shell: bash -l {0}
+        run: python code_gha/DepthTimeTempIO/create_oc_temp_at_depths_nh_calcofiio_M_std.py  
+      - name: Make depth time temperature anom plots at NH25 and 93.30
+        shell: bash -l {0}
+        run: python code_gha/DepthTimeTempIO/plot_oc_temp_at_depths_nh_calcofiio_M_std.py
       - name: Print dir tree and check disk space
         shell: bash {0}
         run: |
