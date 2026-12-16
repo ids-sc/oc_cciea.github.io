@@ -16,9 +16,10 @@ sttn_wnt = ['NH25_CTD', '933_300']
 # sttn_wnt = ['NH05_CTD', '933_267']
 num_sttn = len(sttn_wnt)
 
-# --input directory
-dir_in = ['./data_gha/DepthTimeTempIO', './data_gha/CalCofiIO/']
-dir_in = ['./data_p14/DepthTimeTemp/', './data_p14/CalCofiIO/']
+# --output and input directory
+dir_out = './data_gha/DepthTimeTempIO/'
+dir_in = [dir_out, dir_out]
+# dir_in = ['./data_p14/DepthTimeTemp/', './data_p14/CalCofiIO/']
 
 # --input file type extension
 file_type_in = 'nc'
@@ -36,15 +37,10 @@ title = var_name[0]
 y_lbl = var_name[0]+'(°C)'
 yr_clim_bgn = 1997
 yr_clim_end = iea_yr
-
-# directory out
-dir_out = './data_gha/DepthTimeTempIO/'
-# dir_out = './data_p14/DepthTimeTempIO/'
-
-
 # ----------------------------------------------------------------------
 # --END: Change These
 # ----------------------------------------------------------------------
+num_z_wnt = len(z_wnt)
 
 # months over clim time period
 time_bgn = np.datetime64('{}-01'.format(yr_clim_bgn), 'M')
@@ -61,8 +57,6 @@ da0 = ds0[var_wnt[0]]
 nt = da0.time.shape[0]
 nd = da0.depth.shape[0]
 
-
-num_z_wnt = len(z_wnt)
 df_all_list = []
 ts_lbl_list = []
 metric_list = []
@@ -127,7 +121,6 @@ metric_flat = list(itertools.chain(*metric_list))
 fn_out = 'oc_{}_temperature_at_depths_M.csv'.format(sttn_wnt[0])
 fn_out_csv = fun_pd_df2csvR_time(clmns_iea, df_flat, lat, lon, z_wnt, metric_flat, ts_lbl_flat, dir_out, fn_out, yr_csv_bgn, yr_csv_end)
 
-
 # ----------------------------------------------------------------------------- CalCOFI data
 fn_in = dir_in[1] + '/' + sttn_wnt[1] + '.' + file_type_in
 ds1CC = xr.open_dataset(fn_in)
@@ -146,7 +139,6 @@ ind_correct = np.isfinite(data_correct)
 data_int = np.interp(da1CC.depth.data, da1CC.depth.data[ind_correct],
                      data_correct[ind_correct], left=np.nan, right=np.nan)
 da1CC[:, in_time_correct[0]] = data_int
-
 
 df1_all_list = []
 ts1_lbl_list = []
