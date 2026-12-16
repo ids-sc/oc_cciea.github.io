@@ -18,7 +18,9 @@ num_sttn = len(sttn_wnt)
 
 # --output and input directory
 dir_out = './data_gha/DepthTimeTempIO/'
+#dir_out = './data_p14/DepthTimeTempIO/'
 dir_in = ['./data_gha/DepthTimeTempIO/', './data_gha/CalCofiIO/']
+# dir_in = ['./data_p14/DepthTimeTempIO/', './data_p14/CalCofiIO/']
 
 # --input file type extension
 file_type_in = 'nc'
@@ -96,7 +98,7 @@ for i in range(0, num_z_wnt):
     dfM = dfM.set_index('Datetime')
     dfM['sd'] = dfMsd.values
 
-    ts_lbl1 = '{} m '.format(z_wnt[i]) + 'Monthly ' + title + ' ({}°N)'.format(int(lat))
+    ts_lbl1 = 'NH25 ({}°N) at {} m'.format(int(lat), z_wnt[i])
 
     # --Create monthly CSV, 'fun_pd_df2csvR' expects a list of pd.df. For
     # --the case of monthly means this list only consists of dfM, but a
@@ -187,8 +189,8 @@ for i in range(0, num_z_wnt):
     dfQ = dfMmn.rename(columns={var_wnt[1]: "data"})
     dfQ['sd'] = dfMsd.values.squeeze()
 
-    ts_lbl1 = '{} m '.format(z_wnt[i]) + 'Quarterly ' + title + ' ({}°N)'.format(int(lat))
-
+    ts_lbl1 = 'CalCOFI 93 30 ({}°N) at {} m'.format(int(lat), z_wnt[i])
+    
     # --Create monthly CSV, 'fun_pd_df2csvR' expects a list of pd.df. For
     # --the case of monthly means this list only consists of dfM, but a
     # --CSV for seasonal means will need a list of 4 pd.df for each season.
