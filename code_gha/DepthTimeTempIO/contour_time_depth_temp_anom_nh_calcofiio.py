@@ -86,7 +86,7 @@ dpth_bgn = 0
 dpth_end = 250
 
 # min/max contour limit
-nlvl = 5
+nlvl = 3
 
 # Mark missing samples on top of the x-axis
 mark_missing_NH = 1
