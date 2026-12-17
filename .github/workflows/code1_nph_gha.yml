@@ -39,7 +39,6 @@ jobs:
       - name: install Octave
         run: |
           sudo apt-get update
-          sudo apt-get upgrade -y
           sudo apt-get -y install octave octave-netcdf octave-image
       - name: Run Python download data from Erddap
         shell: bash -l {0}      
