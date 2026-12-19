@@ -30,9 +30,12 @@ jobs:
         run: |
           echo "PYTHONPATH=code_gha/fun_gha/" >> $GITHUB_ENV
 
-      - name: code3_sstspatialglider, plot time x depth temp anoms for the 3 lines
+      - name: plot time x depth temp anoms for the 3 lines
         shell: bash -l {0}
         run: python code_gha/DepthTimeTempGlider/create_60_90_netcdf.py
+      - name: plot time series of temp values at selected depths
+        shell: bash -l {0}
+        run: python code_gha/DepthTimeTempGlider/plot_oc_temp_at_depths_glider_M_std.py
 
       - name: git auto commit
         uses: stefanzweifel/git-auto-commit-action@v7
