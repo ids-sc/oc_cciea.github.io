@@ -101,15 +101,6 @@ for i in range(num_line_wnt):
     ds1 = xr.open_dataset(fn1)
     ds_anom_list.append(ds1)
 
-ds_total_list = []
-for i in range(num_line_wnt):
-    url = 'https://spraydata.ucsd.edu/data/cugn/clim/netcdf/total_z_{}.nc'.format(line_wnt[i])
-    fn1 = fn1_tmplt.format(line_wnt[i])
-    ddd = requests.get(url, timeout=40)
-    open(fn1, 'wb').write(ddd.content)
-    ds1 = xr.open_dataset(fn1)
-    ds_total_list.append(ds1)
-
 # end year is even
 if np.mod(yr_end, 2) == 0:
     xend = yr_end
@@ -189,6 +180,15 @@ for iii in range(num_dis_wnt_list):
     plt.savefig(fn_plot, dpi=300, bbox_inches='tight')
 
 # create CSV at selected depths
+ds_total_list = []
+for i in range(num_line_wnt):
+    url = 'https://spraydata.ucsd.edu/data/cugn/clim/netcdf/total_z_{}.nc'.format(line_wnt[i])
+    fn1 = fn1_tmplt.format(line_wnt[i])
+    ddd = requests.get(url, timeout=40)
+    open(fn1, 'wb').write(ddd.content)
+    ds1 = xr.open_dataset(fn1)
+    ds_total_list.append(ds1)
+
 for iii in range(num_dis_wnt_list):
     # distance average
     dis_wnt = dis_wnt_list[iii]
