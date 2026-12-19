@@ -31,7 +31,7 @@ dis_wnt_list = [np.arange(0, 30, 5), np.arange(0, 80, 5), np.arange(75, 155, 5),
 z_wnt = [20, 50, 100]
 
 # --input directory
-
+dir_out = './data_gha/DepthTimeTempGlider/'
 # dir_out = './data_p14/DepthTimeTempGlider/'
 dir_in = dir_out
 

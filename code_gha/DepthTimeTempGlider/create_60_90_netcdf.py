@@ -96,7 +96,7 @@ ds_list = []
 for i in range(num_line_wnt):
     url = 'https://spraydata.ucsd.edu/data/cugn/clim/netcdf/anomaly_z_{}.nc'.format(line_wnt[i])
     fn1 = fn1_tmplt.format(line_wnt[i])
-    ddd = requests.get(url, timeout=20)
+    ddd = requests.get(url, timeout=40)
     open(fn1, 'wb').write(ddd.content)
     ds1 = xr.open_dataset(fn1)
     ds_list.append(ds1)
