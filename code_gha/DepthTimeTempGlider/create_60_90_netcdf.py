@@ -11,17 +11,6 @@ from matplotlib.ticker import AutoMinorLocator
 from matplotlib import gridspec
 from fun_pd_df2csvR_time import fun_pd_df2csvR_time
 
-import xarray as xr
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-from matplotlib import gridspec
-from matplotlib import interactive
-from matplotlib import rcParams
-from fun_mkdir import fun_mkdir
-interactive(True)
-
-
 
 mpl.rcParams['mathtext.fontset'] = 'stix'
 mpl.rcParams['font.family'] = 'STIXGeneral'
