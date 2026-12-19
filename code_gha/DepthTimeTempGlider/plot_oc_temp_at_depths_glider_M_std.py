@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import matplotlib as mpl
-from fun_pd_df2IEA_fig_blue_test import fun_pd_df2IEA_fig_blue_test
+from fun_pd_df2IEA_fig_blue import fun_pd_df2IEA_fig_blue
 
 
 # turn of toolbar on fig, set font
@@ -88,7 +88,7 @@ for iii in range(num_dis_wnt_list):
         dfM = pd.read_csv(file_M)
 
         # Plot monthly on one figure
-        fun_pd_df2IEA_fig_blue_test(dfM, nr, nc, [1, 2, 3], yr_clim_bgn, yr_clim_end, wndw, yy_wnt, marker_flag=1)
+        fun_pd_df2IEA_fig_blue(dfM, nr, nc, [1, 2, 3], yr_clim_bgn, yr_clim_end, wndw, yy_wnt, marker_flag=1)
 
         file_pre = 'oc_{}'.format(var_wnt)
         fn_fig_M_all = '{}{}_line{}_dis_{}_{}km_Month{}'.format(
