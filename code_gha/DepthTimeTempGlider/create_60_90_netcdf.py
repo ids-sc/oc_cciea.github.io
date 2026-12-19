@@ -11,6 +11,17 @@ from matplotlib.ticker import AutoMinorLocator
 from matplotlib import gridspec
 from fun_pd_df2csvR_time import fun_pd_df2csvR_time
 
+import xarray as xr
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib import gridspec
+from matplotlib import interactive
+from matplotlib import rcParams
+from fun_mkdir import fun_mkdir
+interactive(True)
+
+
 
 mpl.rcParams['mathtext.fontset'] = 'stix'
 mpl.rcParams['font.family'] = 'STIXGeneral'
@@ -92,14 +103,23 @@ yrs_wnt = np.arange(yr_bgn, yr_end+1)
 xlm = [np.datetime64('{}-01-01'.format(yr_bgn)), np.datetime64('{}-12-31'.format(yr_end))]
 
 # download and put dataset in a list, find common years
-ds_list = []
+ds_anom_list = []
 for i in range(num_line_wnt):
     url = 'https://spraydata.ucsd.edu/data/cugn/clim/netcdf/anomaly_z_{}.nc'.format(line_wnt[i])
     fn1 = fn1_tmplt.format(line_wnt[i])
     ddd = requests.get(url, timeout=40)
     open(fn1, 'wb').write(ddd.content)
     ds1 = xr.open_dataset(fn1)
-    ds_list.append(ds1)
+    ds_anom_list.append(ds1)
+
+ds_total_list = []
+for i in range(num_line_wnt):
+    url = 'https://spraydata.ucsd.edu/data/cugn/clim/netcdf/total_z_{}.nc'.format(line_wnt[i])
+    fn1 = fn1_tmplt.format(line_wnt[i])
+    ddd = requests.get(url, timeout=40)
+    open(fn1, 'wb').write(ddd.content)
+    ds1 = xr.open_dataset(fn1)
+    ds_total_list.append(ds1)
 
 # end year is even
 if np.mod(yr_end, 2) == 0:
@@ -132,7 +152,7 @@ for iii in range(num_dis_wnt_list):
                top=0.9, wspace=0.1, hspace=0.4)
 
     for i in range(num_line_wnt):
-        da1 = ds_list[i][var_wnt].sel(distance=dis_wnt).mean('distance').sel(time=ds_list[i].time.dt.year.isin(yrs_wnt))    
+        da1 = ds_anom_list[i][var_wnt].sel(distance=dis_wnt).mean('distance').sel(time=ds_anom_list[i].time.dt.year.isin(yrs_wnt))    
         # subplot axes
         ax1 = plt.subplot(gs1[i, 0])
 
@@ -185,9 +205,9 @@ for iii in range(num_dis_wnt_list):
     dis_wnt = dis_wnt_list[iii]
 
     for jjj in range(num_line_wnt):
-        da0 = ds_list[jjj][var_wnt].sel(distance=dis_wnt).mean('distance').sel(time=ds_list[jjj].time.dt.year.isin(yrs_wnt))
-        da0_lat = ds_list[jjj]['latitude'].sel(distance=dis_wnt).mean('distance')
-        da0_lon = ds_list[jjj]['longitude'].sel(distance=dis_wnt).mean('distance')
+        da0 = ds_total_list[jjj][var_wnt].sel(distance=dis_wnt).mean('distance').sel(time=ds_total_list[jjj].time.dt.year.isin(yrs_wnt))
+        da0_lat = ds_total_list[jjj]['latitude'].sel(distance=dis_wnt).mean('distance')
+        da0_lon = ds_total_list[jjj]['longitude'].sel(distance=dis_wnt).mean('distance')
 
         # nt, nd = ds0M[var_wnt[0]].shape
         nt = da0.time.shape[0]
