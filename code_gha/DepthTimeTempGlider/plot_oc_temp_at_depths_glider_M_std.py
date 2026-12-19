@@ -39,7 +39,7 @@ dir_in = dir_out
 fn_in = '{}oc_line{}_dis_{}_{}km_temperature_at_depths_M.csv'
 
 # --IEA year clim
-yr_clim_bgn = 1997
+yr_clim_bgn = 2007
 yr_clim_end = iea_yr
 
 # --IEA window size

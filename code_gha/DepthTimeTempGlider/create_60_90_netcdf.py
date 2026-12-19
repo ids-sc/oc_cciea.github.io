@@ -57,7 +57,7 @@ y_lbl = var_wnt+'(°C)'
 
 # output data directory
 dir_out = './data_gha/DepthTimeTempGlider/'
-dir_out = './data_p14/DepthTimeTempGlider/'
+# dir_out = './data_p14/DepthTimeTempGlider/'
 
 # -----------------------------------------------------------------------------
 # END: Input variables, change these
