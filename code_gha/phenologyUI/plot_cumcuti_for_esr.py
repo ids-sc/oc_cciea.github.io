@@ -7,18 +7,6 @@ import xarray as xr
 import matplotlib.gridspec as gridspec
 
 
-import xarray as xr
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-from matplotlib import gridspec
-from matplotlib import interactive
-from matplotlib import rcParams
-from fun_mkdir import fun_mkdir
-interactive(True)
-
-
-
 # rc('font', **{'family': 'sans-serif', 'sans-serif': ['Times New Roman']})
 
 # turn of toolbar on fig, set font
