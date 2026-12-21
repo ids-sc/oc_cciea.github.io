@@ -241,7 +241,7 @@ for i in range(0, num_data):
                         bbox={'facecolor': 'none', 'edgecolor': 'none'})
 
 # create output name and save xarray dataset to netcdf file
-fn_out = '{}bakunUI_daily_{}roll_same_ylim.png'.format(
+fn_out = '{}cuti_daily_{}roll_same_ylim.png'.format(
     dir_plots, roll)
 
 plt.savefig(fn_out, dpi=300, bbox_inches='tight')
