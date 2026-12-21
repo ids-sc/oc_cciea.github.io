@@ -464,7 +464,9 @@ year,month,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,7,2026-07,0.38041935483870964,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (45 °N),45.0,nan,nan,1.0
 2026,8,2026-08,0.37458064516129036,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (45 °N),45.0,nan,nan,1.0
 2026,9,2026-09,0.28123333333333334,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (45 °N),45.0,nan,nan,1.0
-2026,10,2026-10,0.3457241379310345,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (45 °N),45.0,nan,nan,1.0
+2026,10,2026-10,0.3122258064516129,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (45 °N),45.0,nan,nan,1.0
+2026,11,2026-11,-1.1980999999999997,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (45 °N),45.0,nan,nan,1.0
+2026,12,2026-12,nan,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (45 °N),45.0,nan,nan,1.0
 1988,1,1988-01,0.23958064516129027,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
 1988,2,1988-02,0.6804137931034483,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
 1988,3,1988-03,1.5658387096774196,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
@@ -930,7 +932,9 @@ year,month,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,7,2026-07,1.940129032258064,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
 2026,8,2026-08,1.7011290322580646,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
 2026,9,2026-09,1.251866666666667,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
-2026,10,2026-10,1.1404137931034484,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
+2026,10,2026-10,1.089,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
+2026,11,2026-11,0.15856666666666666,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
+2026,12,2026-12,nan,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (39 °N),39.0,nan,nan,2.0
 1988,1,1988-01,0.2184516129032258,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0
 1988,2,1988-02,0.156103448275862,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0
 1988,3,1988-03,0.2903870967741936,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0
@@ -1396,4 +1400,6 @@ year,month,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,7,2026-07,0.4760645161290322,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0
 2026,8,2026-08,0.4447741935483871,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0
 2026,9,2026-09,0.5112666666666666,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0
-2026,10,2026-10,0.20727586206896553,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0
+2026,10,2026-10,0.15329032258064518,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0
+2026,11,2026-11,0.37083333333333335,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0
+2026,12,2026-12,nan,nan,nan,nan,CUTI (m^2 s^{-1}),Monthly CUTI (33 °N),33.0,nan,nan,3.0

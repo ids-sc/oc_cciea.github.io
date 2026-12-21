@@ -464,7 +464,9 @@ year,month,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,7,2026-07,2.78058064516129,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (45 °N),45.0,nan,nan,1.0
 2026,8,2026-08,2.56841935483871,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (45 °N),45.0,nan,nan,1.0
 2026,9,2026-09,0.3465999999999999,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (45 °N),45.0,nan,nan,1.0
-2026,10,2026-10,1.1959655172413792,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (45 °N),45.0,nan,nan,1.0
+2026,10,2026-10,1.0423548387096775,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (45 °N),45.0,nan,nan,1.0
+2026,11,2026-11,-0.35813333333333336,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (45 °N),45.0,nan,nan,1.0
+2026,12,2026-12,nan,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (45 °N),45.0,nan,nan,1.0
 1988,1,1988-01,2.718516129032258,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
 1988,2,1988-02,8.65548275862069,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
 1988,3,1988-03,26.922580645161297,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
@@ -930,7 +932,9 @@ year,month,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,7,2026-07,27.34296774193548,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
 2026,8,2026-08,16.022387096774192,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
 2026,9,2026-09,5.712233333333333,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
-2026,10,2026-10,3.7846206896551724,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
+2026,10,2026-10,3.7386129032258055,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
+2026,11,2026-11,0.04643333333333333,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
+2026,12,2026-12,nan,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (39 °N),39.0,nan,nan,2.0
 1988,1,1988-01,0.7281612903225809,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
 1988,2,1988-02,0.5854827586206898,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
 1988,3,1988-03,0.4935806451612904,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
@@ -1396,4 +1400,6 @@ year,month,time,index,error,SElo,SEup,metric,timeseries,lat,lon,depth,order
 2026,7,2026-07,0.013870967741935483,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
 2026,8,2026-08,0.01303225806451613,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
 2026,9,2026-09,0.0021666666666666666,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
-2026,10,2026-10,0.00048275862068965523,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
+2026,10,2026-10,0.0003225806451612904,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
+2026,11,2026-11,0.0004666666666666667,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
+2026,12,2026-12,nan,nan,nan,nan,BEUTI (mmol s^-1 m^-1),Monthly BEUTI (33 °N),33.0,nan,nan,3.0
