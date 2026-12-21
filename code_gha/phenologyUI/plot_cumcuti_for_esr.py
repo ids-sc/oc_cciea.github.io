@@ -7,6 +7,18 @@ import xarray as xr
 import matplotlib.gridspec as gridspec
 
 
+import xarray as xr
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib import gridspec
+from matplotlib import interactive
+from matplotlib import rcParams
+from fun_mkdir import fun_mkdir
+interactive(True)
+
+
+
 # rc('font', **{'family': 'sans-serif', 'sans-serif': ['Times New Roman']})
 
 # turn of toolbar on fig, set font
@@ -25,10 +37,6 @@ iea_yr = 2026
 lat_bgn = 33
 lat_end = 48
 dlat = 3
-
-
-pheno_wnt = ['sti', 'lusi', 'tumi']
-num_basin = len(pheno_wnt)
 
 # --input directory
 dir_out = './data_gha/newUI/'
@@ -71,7 +79,7 @@ color_xyrs = ['limegreen', 'orange', 'dodgerblue', 'red', 'black']
 xlbl = 'Yearday'
 
 # ylabels
-ylbl = 'CUTI (m^2 s^{-1})'
+ylbl = 'CUTI (m²/s)'
 
 # figure size
 fig_wdth = 8.5
@@ -98,6 +106,7 @@ except OSError:
 
 # lat position, start with northern lats at top of figure
 lat_pos = np.arange(lat_end, lat_bgn-dlat, -1*dlat)
+lat_pos[0] = lat_pos[0] - 1
 num_lat_pos = len(lat_pos)
 
 # get yearday of vline dates
@@ -174,7 +183,7 @@ for i in range(0, num_lat_pos):
     for j in range(0, num_xyrs):
         in_xyr = np.where(year == xyrs[j])[0]
         plt.plot(days, np.squeeze(cui[in_xyr, :]),
-                 color=color_xyrs[j], linewidth=1.5, label=xyrs[j].astype('str'))
+                 color=color_xyrs[j], linewidth=1.5, label=int(xyrs[j]))
 
     # --remove top and right axes lines
     ax.spines['top'].set_visible(False)
