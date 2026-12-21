@@ -231,5 +231,5 @@ plt.legend(bbox_to_anchor=(-0.8, 3.52, 1.5, .102), loc=3,
            frameon=None)
 
 # save
-fn_out = '{}oc_CumCUTI_bakun.png'.format(dir_plots)
+fn_out = '{}oc_CUI_cuti.png'.format(dir_plots)
 plt.savefig(fn_out, dpi=300, bbox_inches='tight')
