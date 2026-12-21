@@ -48,6 +48,10 @@ jobs:
         shell: bash -l {0}
         run: python code_gha/phenologyUI/plot_cui_for_esr.py
 
+      - name: code6_bakunUI_gha, plot CumCUTI curves
+        shell: bash -l {0}
+        run: python code_gha/phenologyUI/plot_cumcuti_for_esr.py
+
       - name: Print dir tree and check disk space
         shell: bash {0}
         run: |
