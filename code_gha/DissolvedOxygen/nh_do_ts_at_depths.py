@@ -61,7 +61,7 @@ file_type_out = 'nc'
 file_name_out = 'do_ts'
 
 # dir out
-<<dir_out_dotsnh>>
+dir_out = './data_gha/DissolvedOxygen/'
 
 # --END: Change These
 # ----------------------------------------------------------------------
