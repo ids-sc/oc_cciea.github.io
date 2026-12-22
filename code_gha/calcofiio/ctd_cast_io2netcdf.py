@@ -4,6 +4,7 @@ import pandas as pd
 import numpy as np
 import requests
 import datetime
+import seawater as sw
 from numpy import ma
 
 
@@ -47,7 +48,7 @@ var1_d_lbl = ['line', 'sttn', 'lat', 'lon', 'quarter', 'month']
 var2_d_wnt = ['btl_ammonium', 'btl_chlorophyll_a', 'btl_depth', 'btl_nitrate', 'btl_nitrite','btl_phaeopigment', 'btl_phosphate', 'btl_silicate', 'btl_temperature', 'dynamic_height', 'fluorescence_v', 'oxygen_btl_ml_l', 'oxygen_btl_umol_kg', 'oxygen_ml_l_1', 'oxygen_ml_l_1_cruise_corr', 'oxygen_ml_l_1_sta_corr', 'oxygen_ml_l_2', 'oxygen_ml_l_2_cruise_corr', 'oxygen_ml_l_2_sta_corr', 'oxygen_ml_l_ave_cruise_corr', 'oxygen_ml_l_ave_sta_corr', 'oxygen_umol_kg_1', 'oxygen_umol_kg_2', 'oxygen_umol_kg_ave_sta_corr', 'par', 'ph', 'salinity_1', 'salinity_1_corr', 'salinity_2', 'salinity_2_corr', 'salinity_ave_corr', 'salinity_btl', 'sigma_theta_1', 'spar', 'specific_volume_anomaly', 'temperature_ave']
 
 # var2_b_wnt = ['temperature_ave', 'salinity_ave_corr', 'sigma_theta_1', 'dynamic_height', 'oxygen_ml_l_ave_sta_corr', 'oxygen_btl_ml_l', 'btl_silicate', 'btl_phosphate', 'btl_nitrate', 'btl_nitrite', 'btl_chlorophyll_a', 'btl_phaeopigment']
-var2_b_wnt = ['temperature_ave', 'salinity_ave_corr', 'sigma_theta_1', 'dynamic_height', 'oxygen_ml_l_ave_sta_corr', 'oxygen_ml_l_1', 'btl_silicate', 'btl_phosphate', 'btl_nitrate', 'btl_nitrite', 'btl_chlorophyll_a', 'btl_phaeopigment']
+var2_b_wnt = ['temperature_ave', 'salinity_ave_corr', 'sigma_theta_1', 'dynamic_height', 'oxygen_ml_l_1', 'oxygen_ml_l_ave_sta_corr', 'btl_silicate', 'btl_phosphate', 'btl_nitrate', 'btl_nitrite', 'btl_chlorophyll_a', 'btl_phaeopigment']
 
 # use the bottle labels for the (doesn't seem to have O2Sat so I just put bottle oxygen
 var2_b_lbl = ['R_POTEMP', 'R_SALINITY', 'R_SIGMA', 'R_DYNHT', 'R_O2', 'R_O2Sat', 'R_SIO3', 'R_PO4', 'R_NO3', 'R_NO2', 'R_CHLA', 'R_PHAEO']
@@ -75,7 +76,6 @@ num_var1_d = len(var1_d_lbl)
 num_var2_d = len(var2_d_wnt)
 num_var2_b = len(var2_b_wnt)
 num_qrtr_d = len(qrtr_d)
-
 
 # --------------------------------------------------------------------
 # --Lines and Stations
@@ -249,11 +249,18 @@ for ii in range(0, num_yrs_d*num_qrtr_d):
 
     for jj in range(0, num_sttn):
         da1jj = ds1d_out['var2_mtrx_d'][jj, :, :, ii]
+        zjj = da1jj.depth.data
         for ll in range(0, num_var2_b):
             # get the data wanted
             lbl_var_wnt = var2_b_wnt[ll]
-
-            da1ll = da1jj.sel(var2=lbl_var_wnt)
+            lbl_chck = var2_b_lbl[ll]
+            if lbl_chck == 'R_O2Sat':
+                t = da1jj.sel(var2=var2_b_wnt[0])
+                s = da1jj.sel(var2=var2_b_wnt[1])
+                sato2 = sw.satO2(s, t)
+                da1ll = xr.DataArray(sato2, coords=[zjj], dims=['depth'])
+            else:
+                da1ll = da1jj.sel(var2=lbl_var_wnt)
 
             # interpolate
             dpth_ll = da1ll.depth.data
