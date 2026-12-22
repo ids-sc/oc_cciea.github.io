@@ -30,22 +30,6 @@ jobs:
         run: |
           echo "PYTHONPATH=code_gha/fun_gha/" >> $GITHUB_ENV
 
-      - name: Download NH05 CTD netcdf file
-        uses: Fork-on-the-Table-Collective/upload-to-download-from-gdrive@v2.0.0
-        with:
-          credentials: ${{ secrets.SERVICE_ACCOUNT_KEY_JSON }}
-          actionType: download
-          localPath: ./NH05_CTD.nc
-          googleFileId: 1Bxp72seX9AgqMAFkQMCv9Jmt1FoQ8Edw
-
-      - name: Download NH25 CTD netcdf file
-        uses: Fork-on-the-Table-Collective/upload-to-download-from-gdrive@v2.0.0
-        with:
-          credentials: ${{ secrets.SERVICE_ACCOUNT_KEY_JSON }}
-          actionType: download
-          localPath: ./NH25_CTD.nc
-          googleFileId: 1zzHYGhq6BxE2iXhgbgZHN9P-5cxWaU-c
-
       - name: At select station get DO at certain depths
         shell: bash -l {0}      
         run: python code_gha/DissolvedOxygen/nh_do_ts_at_depths.py
