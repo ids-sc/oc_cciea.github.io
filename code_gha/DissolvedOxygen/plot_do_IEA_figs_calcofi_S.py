@@ -84,6 +84,3 @@ for i in range(0, num_sttn):
     depth = str(int(dfS['depth'][0]))
     fn_fig_S = dir_plots + file_pre + '_' + sttn_wnt[i] + '_' + depth + '_Season' + fig_type
     plt.savefig(fn_fig_S, dpi=300, bbox_inches='tight')
-
-# remove the directory and files that has the downloaded
-shutil.rmtree('./data_x13/')
