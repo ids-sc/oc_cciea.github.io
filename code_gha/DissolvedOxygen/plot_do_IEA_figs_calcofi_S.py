@@ -25,7 +25,8 @@ sttn_wnt = ['933_300', '900_900', '800_800']
 num_sttn = len(sttn_wnt)
 
 # --input directory
-dir_S = './data_x13/csv_files/'
+dir_out = './data_gha/DissolvedOxygen/'
+dir_S = dir_out
 
 # --IEA file names
 file_pre = 'oc_do'
