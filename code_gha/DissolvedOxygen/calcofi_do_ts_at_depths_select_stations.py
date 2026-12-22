@@ -4,15 +4,13 @@ import pandas as pd
 import numpy as np
 from fun_hampel_outlier import hampel
 
-
 # ----------------------------------------------------------------------
 # --BEGIN: Change These
 # ----------------------------------------------------------------------
-
 sttn_wnt = ['800_550', '933_300', '900_900', '800_800']
 
 # --input directory
-dir_in = './data_gha/CalCofiCSV/'
+dir_in = './data_gha/CalCofiIO/'
 
 # station file of 66 CalCOFI stations
 fn_sttn = '{}calcofi_stations66.csv'.format(dir_in)
@@ -67,7 +65,7 @@ z1 = 0
 z2 = 500
 
 # dir out
-dir_out = './data_x13/DissolvedOxygen/'
+dir_out = './data_gha/DissolvedOxygen/'
 
 # --END: Change These
 # ----------------------------------------------------------------------

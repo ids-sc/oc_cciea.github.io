@@ -13,7 +13,8 @@ sttn_wnt = ['933_300', '900_900', '800_800']
 num_sttn = len(sttn_wnt)
 
 # --input directory
-dir_in = './data_x13/DissolvedOxygen/'
+dir_out = './data_gha/DissolvedOxygen/'
+dir_in = dir_out
 
 # --input file type extension
 file_type_in = '.nc'
@@ -47,9 +48,7 @@ ttl_lbl = var_name
 var_time = 'time'
 var_qrtr = 'Quarter'
 
-
 # --output CSV file
-dir_out = './data_x13/csv_files/'
 yr_csv_bgn = 1950
 
 # ----------------------------------------------------------------------

@@ -21,7 +21,8 @@ iea_yr = 2026
 sttn_wnt = ['933_300', '900_900', '800_800']
 
 # --input directory
-dir_Q = './data_x13/DissolvedOxygen/'
+dir_out = './data_gha/DissolvedOxygen/'
+dir_Q = dir_out
 
 # --IEA file names
 file_pre = 'oc_do_calcofi'
