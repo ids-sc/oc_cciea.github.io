@@ -95,7 +95,3 @@ for i in range(0, num_sttn):
     fn_fig_S = '{}{}_{}_Season_threshold{}'.format(
         dir_plots, file_pre, sttn_wnt[i], fig_type)
     plt.savefig(fn_fig_S, dpi=100, bbox_inches='tight')
-
-# remove the directory and files that has the downloaded
-os.remove("./NH05_AragSat.nc")
-os.remove("./NH25_AragSat.nc")
