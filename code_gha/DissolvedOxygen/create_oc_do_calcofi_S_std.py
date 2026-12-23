@@ -38,7 +38,7 @@ num_att = len(att_wnt)
 depth = np.float64(150)
 
 # --IEA file names
-file_pre = 'oc_do'
+file_pre = 'oc_do_calcofi'
 
 # --IEA labels
 y_lbl = 'DO (ml/L)'
