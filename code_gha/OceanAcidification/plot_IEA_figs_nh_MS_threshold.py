@@ -23,7 +23,8 @@ num_sttn = len(sttn_wnt)
 
 # --input directory
 dir_M = './csv_for_erddap/'
-dir_S = './csv_for_erddap/'
+dir_out = './data_gha/aragoniteNH/'
+dir_S = dir_out
 
 # --IEA file names
 file_pre = 'oc_arg_Newport'
