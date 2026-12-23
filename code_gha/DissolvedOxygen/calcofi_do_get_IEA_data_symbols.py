@@ -8,16 +8,15 @@ from C_iea_calcofi import C_iea
 # ----------------------------------------------------------------------
 # --BEGIN: Change These
 # ----------------------------------------------------------------------
-
 # IEA year
 iea_yr = 2026
-# iea_yr = 2025
 
 # --input directory
-dir_in = './data_x13/DissolvedOxygen/'
+dir_out = './data_gha/DissolvedOxygenSpatial/'
+dir_in = dir_out
 
 # station file of 66 CalCOFI stations
-dir_sttn_in = './data_gha/CalCofiCSV/'
+dir_sttn_in = './data_gha/CalCofiIO/'
 fn_sttn = '{}calcofi_stations66.csv'.format(dir_sttn_in)
 var_fn_sttn = ['Line', 'Station', 'Lat', 'Lon', 'Distance']
 
@@ -79,8 +78,6 @@ data_wnt = ['data_end', 'mn5_sd', 'trnd5_sd']
 # higher/lower than 1sd
 mrkr_wnt = ['map_marker_anom', 'map_marker_mn5', 'map_marker_trnd5']
 
-# output directory
-dir_out = './data_x13/DissolvedOxygen/'
 # ----------------------------------------------------------------------
 # --END: Change These
 # ----------------------------------------------------------------------

@@ -116,8 +116,8 @@ class C_iea(object):
 
         # IEA MAP SYMBOLS
         # 1) Data or Anom symbols
-        self.data_end = self.data[-1]
-        self.anom_end = self.anom[-1]
+        self.data_end = self.data.iloc[-1]
+        self.anom_end = self.anom.iloc[-1]
 
         # less/greater than sd of the whole time series
 

@@ -9,14 +9,11 @@ from fun_hampel_outlier import hampel
 # --BEGIN: Change These
 # ----------------------------------------------------------------------
 # --input directory
-dir_in = './data_gha/CalCofiCSV/'
-# dir_in = './oc_cciea.github.io/data_gha/CalCofiCSV/'
+dir_in = './data_gha/CalCofiIO/'
 
 # station file of 66 CalCOFI stations
 fn_sttn = '{}calcofi_stations66.csv'.format(dir_in)
-# fn_sttn = './data_x13/CalCofiCSV/calcofi_stations66.csv'
 var_fn_sttn = ['Line', 'Station', 'Lat', 'Lon', 'Distance', 'Depth']
-
 
 # --input file type extension
 file_type_in = 'nc'
@@ -67,7 +64,7 @@ z1 = 0
 z2 = 500
 
 # dir out
-dir_out = './data_x13/DissolvedOxygen/'
+dir_out = './data_gha/DissolvedOxygenSpatial/'
 
 # --END: Change These
 # ----------------------------------------------------------------------

@@ -50,14 +50,16 @@ iea_yr = 2026
 # prelim ctd OxAve_StaCorr data has a few problems
 # eg winter 2023 90-110, Spring 2023  86.7-60 and 86.7-70
 # other stations don't look great, filter by unusual large values at the three depths
-chck_lrg = [10, 4.3, 10]
+chck_lrg = [10, 4.3, 10, 10]
+chck_lrg = [30, 30, 30, 30]
 
 # chck_top = 15
 # chck_bttm = 5
 
 
 # dir of spatial IEA stats
-dir_in = './data_x13/DissolvedOxygen/'
+dir_out = './data_gha/DissolvedOxygenSpatial/'
+dir_in = dir_out
 
 # the file names have z1 and z2 (depth range to find minimum values)
 z1 = 0
@@ -77,8 +79,8 @@ ytck = np.arange(30.5, 36, 2)
 xtck = np.arange(-124, -116, 2)
 
 # seasons to contour
-season_name = ['Winter', 'Spring', 'Summer']
-season_lbl = ['1', '2', '3']
+season_name = ['Winter', 'Spring', 'Summer', 'Fall']
+season_lbl = ['1', '2', '3', '4']
 
 # output file name
 file_pre_out = 'oc_do_spatial'
@@ -103,7 +105,7 @@ dx_shallow = np.array([0.2, -0.2, 0.1, 0.1, -0.0, 0.2, 0.1, 0.15, -0.1, 0.1, 0.2
 dy_shallow = np.array([0.0, 0.05, 0.1, 0.1, -0.15, -0.1, 0.1, 0.0, 0.1, 0.1, -0.1])
 
 # --plot directory
-dir_plot_out = './figures_gha/DissolvedOxygen/'
+dir_plot_out = './figures_gha/DissolvedOxygenSpatial/'
 
 # ----------------------------------------------------------------------
 # --END: Change These
@@ -403,6 +405,5 @@ for i in range(num_season):
     # filename out for plots and corr netcdf files
     plt.savefig(dir_fn)
 
-
 # remove the directory and files that has the downloaded
-shutil.rmtree(dir_in)
+# shutil.rmtree(dir_in)
