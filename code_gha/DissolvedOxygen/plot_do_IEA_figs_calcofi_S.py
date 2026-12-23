@@ -29,7 +29,7 @@ dir_out = './data_gha/DissolvedOxygen/'
 dir_S = dir_out
 
 # --IEA file names
-file_pre = 'oc_do'
+file_pre = 'oc_do_calcofi'
 num_pre = len(file_pre)
 
 # --IEA year clim
@@ -82,5 +82,6 @@ for i in range(0, num_sttn):
                                      threshold)
 
     depth = str(int(dfS['depth'][0]))
-    fn_fig_S = dir_plots + file_pre + '_' + sttn_wnt[i] + '_' + depth + '_Season' + fig_type
+    # fn_fig_S = dir_plots + file_pre + '_' + sttn_wnt[i] + '_' + depth + '_Season' + fig_type
+    fn_fig_S = dir_plots + file_pre + '_' + sttn_wnt[i] + '_Season' + fig_type
     plt.savefig(fn_fig_S, dpi=300, bbox_inches='tight')

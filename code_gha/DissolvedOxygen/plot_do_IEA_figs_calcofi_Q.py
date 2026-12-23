@@ -82,7 +82,7 @@ for i in range(len(ordr_list)):
 
 # Plot monthly on one figure
 fun_pd_df2IEA_fig_threshold_blue(
-    dfQ, nr, nc, [1, 2, 3], yr_clim_bgn, yr_clim_end, wndw, yy_wnt, threshold, marker_flag=0)
+    dfQ, nr, nc, [1, 2, 3], yr_clim_bgn, yr_clim_end, wndw, yy_wnt, threshold, marker_flag=1)
 
 sttn_wnt_all = '_'.join(sttn_wnt)
 fn_fig_Q_all = '{}{}_{}_Quarter{}'.format(
